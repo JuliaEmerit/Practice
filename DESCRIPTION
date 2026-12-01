@@ -1,0 +1,15 @@
+Package: practice
+Title: Research Compendium of the WildFinder Project
+Version: 0.0.0.9000
+Authors@R: 
+    person("Julia", "Emerit", , "julia.emerit@orange.fr", role = c("aut", "cre", "cph"),
+           comment = c(ORCID = "0009-0001-0172-5367"))
+Description: Provides code to retrieve and analyze the WWF WildFinder 
+    database.
+License: GPL (>= 3)
+Config/roxygen2/version: 8.1.1
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+Imports: 
+    here,
+    utils
