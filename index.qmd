@@ -9,6 +9,11 @@ execute:
 
 On ne sait pas mais on peut regarder
 
-``` {.R .Figure}
+``` {.R}
+#|label: tbl-les ours habitent dans des ecoregions
+#|warning: FALSE
+#|echo: FALSE
 #insérer le tableau
+knitr::kable("outputs/tableau_ours.csv")
+
 ```

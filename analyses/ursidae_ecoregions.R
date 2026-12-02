@@ -19,6 +19,8 @@ my_count <- ecoregions_merged |>
   dplyr::group_by(sci_name) |>
   dplyr::count(ecoregion)
 
+write.csv(my_count, "outputs/tableau_ours.csv")
+
 figure <- ggplot(my_count, aes(x = sci_name, y = my_count)) +
   geom_col(fill = "steelblue") +
   coord_flip() +
