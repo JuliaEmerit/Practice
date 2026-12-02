@@ -1,5 +1,14 @@
 ---
 title: "Les ours" 
-format: 
-
+format: PDF
+execute: 
+    echo: FALSE
 ---
+
+##Où habitent les ours ?
+
+On ne sait pas mais on peut regarder
+
+``` {.R .Figure}
+#insérer le tableau
+```
