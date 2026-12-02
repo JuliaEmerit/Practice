@@ -1,1 +1,3 @@
 .Rbuildignore
+/.quarto/
+**/*.quarto_ipynb
