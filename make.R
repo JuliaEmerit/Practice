@@ -20,3 +20,9 @@ dir.create(here::here("figures"))
 
 #Run project
 source (here::here("analyses", "download-data.R"))
+
+#import files 
+ecoregions_list <- readr::read_csv ("data/wildfinder/wildfinder-ecoregions_list.csv")
+ecoregions_species <- readr::read_csv ("data/wildfinder/wildfinder-ecoregions_species.csv")
+mammals_list <- readr::read_csv ("data/wildfinder/wildfinder-mammals_list.csv")
+
