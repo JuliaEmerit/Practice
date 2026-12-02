@@ -10,7 +10,7 @@ my_count <- ecoregions_merged |>
 figure <- ggplot(my_count,
        aes(x = sci_name,
            y = my_count)) +
-  geom_col(fill = "steelblue") +
+  geom_col(fill = "green") +
   coord_flip() +
   labs(
     x = "",
