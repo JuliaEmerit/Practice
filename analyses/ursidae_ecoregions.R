@@ -1,16 +1,26 @@
-ours <-ursidae()
-ecoregions_merged <- merge(ecoregions_species, ours, by = "species_id", all=TRUE, no.dups=FALSE)
-ecoregions_merged <- merge(ecoregions_merged, ecoregions_list, by = "ecoregion_id", all=TRUE, no.dups=FALSE)
-ecoregions_merged <- ecoregions_merged[!is.na(ecoregions_merged$family),]
+ours <- ursidae()
+ecoregions_merged <- merge(
+  ecoregions_species,
+  ours,
+  by = "species_id",
+  all = TRUE,
+  no.dups = FALSE
+)
+ecoregions_merged <- merge(
+  ecoregions_merged,
+  ecoregions_list,
+  by = "ecoregion_id",
+  all = TRUE,
+  no.dups = FALSE
+)
+ecoregions_merged <- ecoregions_merged[!is.na(ecoregions_merged$family), ]
 
-my_count <- ecoregions_merged |> 
-    dplyr::group_by(sci_name) |>
-    dplyr::count(ecoregion)
+my_count <- ecoregions_merged |>
+  dplyr::group_by(sci_name) |>
+  dplyr::count(ecoregion)
 
-figure <- ggplot(my_count,
-       aes(x = sci_name,
-           y = my_count)) +
-  geom_col(fill = "steelblue") +
+figure <- ggplot(my_count, aes(x = sci_name, y = my_count)) +
+  geom_col(fill = "steel") +
   coord_flip() +
   labs(
     x = "",
