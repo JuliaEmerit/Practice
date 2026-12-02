@@ -18,3 +18,14 @@ figure <- ggplot(my_count,
     title = ""
   ) +
   theme_minimal()
+
+
+ggsave(
+  filename = "figure.png",
+  plot = figure,
+  width = 8,
+  height = 6,
+  units = "in",
+  dpi = 300
+)
+
