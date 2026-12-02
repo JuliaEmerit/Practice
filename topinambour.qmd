@@ -1,0 +1,8 @@
+
+#Un potit bout de code
+
+```{r}
+a <- b <- dplyr::filter (
+    species == "Ursidae"
+)
+```
