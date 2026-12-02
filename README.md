@@ -1,5 +1,5 @@
 Title: Practice
-Author: Julia et Benjamin K.
+Author: Julia Emerit et Benjamin K.
 Description: Ce projet nous permet de nous entrainer à créer un research compendium reproductible
 License: GPL-3 https://choosealicense.com/licenses/gpl-3.0/
 
